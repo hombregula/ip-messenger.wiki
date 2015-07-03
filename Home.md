@@ -30,7 +30,7 @@ registered in public_ip file.
          user_psw.
 
 3. The script goes in to standby mode during the period time, and so on.
-   For this script I have used three python libraries:
+   For this script there were used three python libraries:
    * _requests_: To check the current ip address.
    * _smtplib_: To send the mail.
    * _time_: To put the script in to standby mode.
